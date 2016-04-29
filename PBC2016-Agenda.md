@@ -1,5 +1,5 @@
 # Day 1 - Monday, June 13
-* 08:45: General Remarks
+* 08:45: [General Remarks](https://github.com/JulesKouatchou/PBC2016/blob/master/Lectures/Day_01/00_General_Remarks/PBC20016_GeneralRemarks.pdf), Jules Kouatchou
 * 09:00: Introduction to Python
 * 10:00: If, Loops, While Statements
 * 10:45: **Break**
