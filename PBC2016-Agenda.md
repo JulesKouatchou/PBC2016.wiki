@@ -1,0 +1,41 @@
+# Day 1 - Monday, June 13
+* 08:45: General Remarks
+* 09:00: Introduction to Python
+* 10:00: If, Loops, While Statements
+* 10:45: **Break**
+* 11:00: List, Tuples, Dictionary
+* 12:15: **Lunch**
+* 13:15: Functions and Modules
+* 14:45: **Break**
+* 15:00: File I/O
+* 16:00: Exception Handling
+* 16:30: List Comprehension
+* 17:15: Adjourn
+
+
+# Day 2 - Wednesday, June 15
+* 08:30: Introduction to iPython Notebook
+* 09:15: Numpy
+* 10:15: **Break**
+* 10:30: Matplotlib
+* 11:30: Introduction to SciPy
+* 12:15: **Lunch**
+* 13:15: Introduction to OOP with Python
+* 14:30: Introduction to Version Control with Git
+* 15:30: **Break**
+* 15:45: Packaging and Deployment
+* 17:15: Adjourn
+
+
+# Day 3 - Friday, June 17
+* 08:30: Recursion and Programming by Contract
+* 10:00: **Break**
+* 10:15: Interface with C or Fortran
+* 11:15: GUI with Python
+* 12:15: **Lunch**
+* 13:15: Space Science Application
+* 14:15: Engineering Application
+* 15:15: **Break**
+* 15:30: Earth Science Application
+* 16:30: Wrap-up/Feedback
+* 17:00: Adjourn
