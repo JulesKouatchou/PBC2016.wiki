@@ -1,7 +1,7 @@
 # Day 1 - Monday, June 13
 * 08:45: [General Remarks](http://github.com/JulesKouatchou/PBC2016/blob/master/Lectures/Day_01/00_General_Remarks/PBC2016_GeneralRemarks.pdf), Jules Kouatchou
 * 09:00: [Introduction to Python](http://github.com/JulesKouatchou/PBC2016/blob/master/Lectures/Day_01/01_Introduction_Python/PBC2016_IntroductionPython.pdf), Jules Kouatchou
-* 10:00: If, Loops, While Statements
+* 10:00: [Conditionals and Loops](http://github.com/JulesKouatchou/PBC2016/blob/master/Lectures/Day_01/02_Conditionals_Loops/PBC2016_ConditionalLoops.ipynb), Brent Smith
 * 10:45: **Break**
 * 11:00: List, Tuples, Dictionary
 * 12:15: **Lunch**
