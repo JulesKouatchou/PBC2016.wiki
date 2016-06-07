@@ -3,13 +3,15 @@
 * 09:00: [Introduction to Python](http://github.com/JulesKouatchou/PBC2016/blob/master/Lectures/Day_01/01_Introduction_Python/PBC2016_IntroductionPython.pdf), Jules Kouatchou
 * 10:00: [Conditionals and Loops](http://github.com/JulesKouatchou/PBC2016/blob/master/Lectures/Day_01/02_Conditionals_Loops/PBC2016_ConditionalLoops.ipynb), Brent Smith
 * 10:45: **Break**
-* 11:00: List, Tuples, Dictionary
+* 11:00: [Lists, Tuples, Dictionaries](http://github.com/JulesKouatchou/PBC2016/blob/master/Lectures/Day_01/03_List_Tuple_Dict/PBC2016_ListDictionaryTuples.ipynb), Jules Kouatchou
 * 12:15: **Lunch**
-* 13:15: Functions and Modules
+* 13:15: Functions and Modules, Jeremy Perkins
 * 14:45: **Break**
-* 15:00: File I/O
-* 16:00: Exception Handling
-* 16:30: List Comprehension
+* 15:00: [File Input/Output](http://github.com/JulesKouatchou/PBC2016/blob/master/Lectures/Day_01/05_File_IO/PBC20016_File_IO.ipynb), Carlos Cruz
+* 16:00: [Exception Handling](http://github.com/JulesKouatchou/PBC2016/blob/master/Lectures/Day_01/06_Exception_Handling/PBC2016_Exception_Handling.ipynb), Carlos Cruz
+* 16:30: [List Comprehension](http://github.com/JulesKouatchou/PBC2016/blob/master/Lectures/Day_01/07_List_Comprehension/PBC2016_ListComprehensions.ipynb)
+* [Strings](http://github.com/JulesKouatchou/PBC2016/blob/master/Lectures/Day_01/08_Strings/PBC2016_Strings.ipynb)
+* [Datetime](http://github.com/JulesKouatchou/PBC2016/blob/master/Lectures/Day_01/09_Datetime/PBC2016_Datetime.ipynb)
 * 17:15: Adjourn
 
 
