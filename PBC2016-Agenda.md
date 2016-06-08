@@ -22,7 +22,7 @@
 * 09:15: Numpy, Brad Cenko
 * 10:15: **Break**
 * 10:30: Matplotlib, Andrey Timokhin
-* 11:30: Introduction to SciPy, Jules Kouatchou
+* 11:30: [Introduction to SciPy](http://github.com/JulesKouatchou/PBC2016/blob/master/Lectures/Day_02/04_Introduction_Scipy/PBC2016_IntroductionSciPy.ipynb), Jules Kouatchou
 * 12:15: **Lunch**
 * 13:15: Introduction to OOP with Python, John David
 * 14:30: Introduction to Version Control with Git, Carlos Cruz
@@ -32,7 +32,7 @@
 
 
 # Day 3 - Friday, June 17
-* 08:30: Recursion and Programming by Contract, Thomas Meyer
+* 08:30: [Recursion and Programming by Contract](http://github.com/JulesKouatchou/PBC2016/blob/master/Lectures/Day_03/01_Programming_Contract/PBC2016_Programming_by_Contract.ipynb), Thomas Meyer
 * 10:00: **Break**
 * 10:15: Interface with C or Fortran, John David
 * 11:15: GUI with Python, Andrey Timokhin
