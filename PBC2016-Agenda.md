@@ -10,9 +10,11 @@
 * 15:00: [File Input/Output](http://github.com/JulesKouatchou/PBC2016/blob/master/Lectures/Day_01/05_File_IO/PBC20016_File_IO.ipynb), Carlos Cruz
 * 16:00: [Exception Handling](http://github.com/JulesKouatchou/PBC2016/blob/master/Lectures/Day_01/06_Exception_Handling/PBC2016_Exception_Handling.ipynb), Carlos Cruz
 * 16:30: [List Comprehension](http://github.com/JulesKouatchou/PBC2016/blob/master/Lectures/Day_01/07_List_Comprehension/PBC2016_ListComprehensions.ipynb), Jules Kouatchou
+* 17:15: Adjourn
+
+### Supplemental Lectures
 * [Strings](http://github.com/JulesKouatchou/PBC2016/blob/master/Lectures/Day_01/08_Strings/PBC2016_Strings.ipynb), Jules Kouatchou
 * [Datetime](http://github.com/JulesKouatchou/PBC2016/blob/master/Lectures/Day_01/09_Datetime/PBC2016_Datetime.ipynb), Jules Kouatchou
-* 17:15: Adjourn
 
 
 # Day 2 - Wednesday, June 15
