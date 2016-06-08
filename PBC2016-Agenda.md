@@ -18,28 +18,28 @@
 
 
 # Day 2 - Wednesday, June 15
-* 08:30: Introduction to iPython Notebook
-* 09:15: Numpy
+* 08:30: Introduction to iPython Notebook, Thomas Rusu
+* 09:15: Numpy, Brad Cenko
 * 10:15: **Break**
-* 10:30: Matplotlib
-* 11:30: Introduction to SciPy
+* 10:30: Matplotlib, Andrey Timokhin
+* 11:30: Introduction to SciPy, Jules Kouatchou
 * 12:15: **Lunch**
-* 13:15: Introduction to OOP with Python
-* 14:30: Introduction to Version Control with Git
+* 13:15: Introduction to OOP with Python, John David
+* 14:30: Introduction to Version Control with Git, Carlos Cruz
 * 15:30: **Break**
-* 15:45: Packaging and Deployment
+* 15:45: Packaging and Deployment, Steve Waterbury
 * 17:15: Adjourn
 
 
 # Day 3 - Friday, June 17
-* 08:30: Recursion and Programming by Contract
+* 08:30: Recursion and Programming by Contract, Thomas Meyer
 * 10:00: **Break**
-* 10:15: Interface with C or Fortran
-* 11:15: GUI with Python
+* 10:15: Interface with C or Fortran, John David
+* 11:15: GUI with Python, Andrey Timokhin
 * 12:15: **Lunch**
-* 13:15: Space Science Application
-* 14:15: Engineering Application
+* 13:15: Introduction to Basemap, Peter Hall
+* 14:15: Engineering Application, Steve Waterbury
 * 15:15: **Break**
-* 15:30: Earth Science Application
+* 15:30: Earth Science Application, Ali L.Yagci
 * 16:30: Wrap-up/Feedback
 * 17:00: Adjourn
