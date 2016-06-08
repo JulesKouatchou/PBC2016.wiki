@@ -14,7 +14,7 @@
 
 ### Supplemental Lectures
 * [Strings](http://github.com/JulesKouatchou/PBC2016/blob/master/Lectures/Day_01/08_Strings/PBC2016_Strings.ipynb), Jules Kouatchou
-* [Datetime](http://github.com/JulesKouatchou/PBC2016/blob/master/Lectures/Day_01/09_Datetime/PBC2016_Datetime.ipynb), Jules Kouatchou
+* [Datetime module](http://github.com/JulesKouatchou/PBC2016/blob/master/Lectures/Day_01/09_Datetime/PBC2016_Datetime.ipynb), Jules Kouatchou
 
 
 # Day 2 - Wednesday, June 15
