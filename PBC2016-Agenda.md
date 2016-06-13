@@ -18,10 +18,10 @@
 
 
 # Day 2 - Wednesday, June 15
-* 08:30: Introduction to iPython Notebook, Thomas Rusu
-* 09:15: Numpy, Brad Cenko
+* 08:30: [Introduction to (Python) Jupyter Notebook](http://github.com/JulesKouatchou/PBC2016/blob/master/Lectures/Day_02/01_Notebook_Intro/PBC2016_Notebook_Intro.ipynb), Brent Smith
+* 09:15: [Numpy](http://github.com/JulesKouatchou/PBC2016/blob/master/Lectures/Day_02/02_Numpy/PBC2016_Numpy.ipynb), Brad Cenko
 * 10:15: **Break**
-* 10:30: Matplotlib, Andrey Timokhin
+* 10:30: [Matplotlib](http://github.com/JulesKouatchou/PBC2016/blob/master/Lectures/Day_02/03_Matplotlib/PBC2016_Matplotlib.ipynb), Andrey Timokhin
 * 11:30: [Introduction to SciPy](http://github.com/JulesKouatchou/PBC2016/blob/master/Lectures/Day_02/04_Introduction_Scipy/PBC2016_IntroductionSciPy.ipynb), Jules Kouatchou
 * 12:15: **Lunch**
 * 13:15: Introduction to OOP with Python, John David
