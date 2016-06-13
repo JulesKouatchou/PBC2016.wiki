@@ -5,7 +5,7 @@
 * 10:45: **Break**
 * 11:00: [Lists, Tuples, Dictionaries](http://github.com/JulesKouatchou/PBC2016/blob/master/Lectures/Day_01/03_List_Tuple_Dict/PBC2016_ListDictionaryTuples.ipynb), Jules Kouatchou
 * 12:15: **Lunch**
-* 13:15: Functions and Modules, Jeremy Perkins
+* 13:15: [Functions and Modules](http://github.com/JulesKouatchou/PBC2016/blob/master/Lectures/Day_01/04_Function_Module/PBC2016_FunctionsModules.ipynb), Jeremy Perkins
 * 14:45: **Break**
 * 15:00: [File Input/Output](http://github.com/JulesKouatchou/PBC2016/blob/master/Lectures/Day_01/05_File_IO/PBC2016_File_IO.ipynb), Carlos Cruz
 * 16:00: [Exception Handling](http://github.com/JulesKouatchou/PBC2016/blob/master/Lectures/Day_01/06_Exception_Handling/PBC2016_Exception_Handling.ipynb), Carlos Cruz
