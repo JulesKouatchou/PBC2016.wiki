@@ -25,7 +25,7 @@
 * 11:30: [Introduction to SciPy](http://github.com/JulesKouatchou/PBC2016/blob/master/Lectures/Day_02/04_Introduction_Scipy/PBC2016_IntroductionSciPy.ipynb), Jules Kouatchou
 * 12:15: **Lunch**
 * 13:15: Introduction to OOP with Python, John David
-* 14:30: Introduction to Version Control with Git, Carlos Cruz
+* 14:30: [Introduction to Version Control with Git](http://github.com/JulesKouatchou/PBC2016/blob/master/Lectures/Day_02/06_Version_Control_Git/PBC2016_Version_Control_Git.pdf), Carlos Cruz
 * 15:30: **Break**
 * 15:45: Packaging and Deployment, Steve Waterbury
 * 17:15: Adjourn
