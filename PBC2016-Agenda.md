@@ -24,7 +24,7 @@
 * 10:30: [Matplotlib](http://github.com/JulesKouatchou/PBC2016/blob/master/Lectures/Day_02/03_Matplotlib/PBC2016_Matplotlib.ipynb), Andrey Timokhin
 * 11:30: [Introduction to SciPy](http://github.com/JulesKouatchou/PBC2016/blob/master/Lectures/Day_02/04_Introduction_Scipy/PBC2016_IntroductionSciPy.ipynb), Jules Kouatchou
 * 12:15: **Lunch**
-* 13:15: Introduction to OOP with Python, John David
+* 13:15: [Introduction to OOP with Python](http://github.com/JulesKouatchou/PBC2016/blob/master/Lectures/Day_02/05_OOP/PBC2016_Object_Oriented_Programming.ipynb), John David
 * 14:30: [Introduction to Version Control with Git](http://github.com/JulesKouatchou/PBC2016/blob/master/Lectures/Day_02/06_Version_Control_Git/PBC2016_Version_Control_Git.pdf), Carlos Cruz
 * 15:30: **Break**
 * 15:45: [Packaging and Deployment](http://github.com/JulesKouatchou/PBC2016/blob/master/Lectures/Day_02/07_Packaging_Deployment/PBC2016_Packaging_and_Deployment.ipynb), Steve Waterbury
