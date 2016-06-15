@@ -27,7 +27,7 @@
 * 13:15: Introduction to OOP with Python, John David
 * 14:30: [Introduction to Version Control with Git](http://github.com/JulesKouatchou/PBC2016/blob/master/Lectures/Day_02/06_Version_Control_Git/PBC2016_Version_Control_Git.pdf), Carlos Cruz
 * 15:30: **Break**
-* 15:45: Packaging and Deployment, Steve Waterbury
+* 15:45: [Packaging and Deployment](http://github.com/JulesKouatchou/PBC2016/blob/master/Lectures/Day_02/07_Packaging_Deployment/PBC2016_Packaging_and_Deployment.ipynb), Steve Waterbury
 * 17:15: Adjourn
 
 
