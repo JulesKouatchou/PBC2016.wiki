@@ -34,8 +34,8 @@
 # Day 3 - Friday, June 17
 * 08:30: [Recursion and Programming by Contract](http://github.com/JulesKouatchou/PBC2016/blob/master/Lectures/Day_03/01_Programming_Contract/PBC2016_Programming_by_Contract.ipynb), Thomas Meyer
 * 10:00: **Break**
-* 10:15: Interface with C or Fortran, John David
-* 11:15: GUI with Python, Andrey Timokhin
+* 10:15: [Interface with C or Fortran](http://github.com/JulesKouatchou/PBC2016/blob/master/Lectures/Day_03/02_Interface_C_Fortran/PBC2016_F2Py.pdf), John David
+* 11:15: [GUI with Python](http://github.com/JulesKouatchou/PBC2016/blob/master/Lectures/Day_03/03_GUI/PBC2016_GUI_with_GTK.ipynb), Andrey Timokhin
 * 12:15: **Lunch**
 * 13:15: [Introduction to Basemap](https://github.com/JulesKouatchou/PBC2016/blob/master/Lectures/Day_03/04_Basemap/bcbm_instructions.txt), Peter Hall
 * 14:15: Engineering Application, Steve Waterbury
