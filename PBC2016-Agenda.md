@@ -37,10 +37,10 @@
 * 10:15: [Interface with C or Fortran](http://github.com/JulesKouatchou/PBC2016/blob/master/Lectures/Day_03/02_Interface_C_Fortran/PBC2016_Interface_C_Fortran.ipynb), John David
 * 11:15: [GUI with Python](http://github.com/JulesKouatchou/PBC2016/blob/master/Lectures/Day_03/03_GUI/PBC2016_GUI_with_GTK.ipynb), Andrey Timokhin
 * 12:15: **Lunch**
-* 13:15: [Introduction to Basemap](https://github.com/JulesKouatchou/PBC2016/blob/master/Lectures/Day_03/04_Basemap/bcbm_instructions.txt), Peter Hall
-* 14:15: [Engineering Application](https://github.com/JulesKouatchou/PBC2016/blob/master/Lectures/Day_03/05_Engineering_App), Steve Waterbury
+* 13:15: [Introduction to Basemap](http://github.com/JulesKouatchou/PBC2016/blob/master/Lectures/Day_03/04_Basemap/bcbm_instructions.txt), Peter Hall
+* 14:15: [Engineering Application](http://github.com/JulesKouatchou/PBC2016/blob/master/Lectures/Day_03/05_Engineering_App), Steve Waterbury
 * 15:15: **Break**
-* 15:30: Earth Science Application, Ali L.Yagci
+* 15:30: [Earth Science Application](http://github.com/JulesKouatchou/PBC2016/blob/master/Lectures/Day_03/06_Earth_Science_App/PythonBootcamp2016_Yagci.pdf), Ali L.Yagci
 * 16:30: Wrap-up/Feedback
 * 17:00: Adjourn
 
