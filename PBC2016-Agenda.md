@@ -43,3 +43,7 @@
 * 15:30: Earth Science Application, Ali L.Yagci
 * 16:30: Wrap-up/Feedback
 * 17:00: Adjourn
+
+### Supplemental Lectures
+
+* [Executing a Python Script on an Android device](https://github.com/JulesKouatchou/PBC2016/blob/master/Lectures/Day_03/07_Android/nomen.py), Jesse Meyer
