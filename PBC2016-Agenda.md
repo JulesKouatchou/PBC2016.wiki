@@ -46,4 +46,4 @@
 
 ### Supplemental Lectures
 
-* [Executing a Python Script on an Android device](https://github.com/JulesKouatchou/PBC2016/blob/master/Lectures/Day_03/07_Android/nomen.py), Jesse Meyer
+* [Executing a Python Script on an Android device](http://github.com/JulesKouatchou/PBC2016/tree/master/Lectures/Day_03/07_Android), Jesse Meyer
