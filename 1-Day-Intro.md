@@ -15,7 +15,7 @@
 * 12:10 pm - Lunch
 * 1:10 pm - __Lists, Dictionaries, Tuples__ (Terri Brandt)
 * 1:50 pm - Break
-* 2:00 pm - __Functions and Modules__ (Brent Smith)
+* 2:00 pm - __Functions and Modules__ 
 * 2:40 pm - Break
 * 2:50 pm - __File I/O (including ```xlrd```) and List Comprehensions__ (Jules Kaouatchou)
 * 3:30 pm - Break
