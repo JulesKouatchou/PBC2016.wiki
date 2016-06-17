@@ -11,7 +11,7 @@
 * 10:30 am - Break
 * 10:40 am - __Introduction to Python__ (Steve Waterbury)
 * 11:20 am - Break
-* 11:30 am - __Conditionals & Loops__
+* 11:30 am - __Conditionals & Loops__ (Terri Brandt)
 * 12:10 pm - Lunch
 * 1:10 pm - __Lists, Dictionaries, Tuples__ (Terri Brandt)
 * 1:50 pm - Break
