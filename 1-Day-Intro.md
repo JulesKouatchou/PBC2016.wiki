@@ -17,7 +17,7 @@
 * 1:50 pm - Break
 * 2:00 pm - __Functions and Modules__
 * 2:40 pm - Break
-* 2:50 pm - __File I/O and List Comprehensions__ (Jules Kaouatchou)
+* 2:50 pm - __File I/O (including xlrd) and List Comprehensions__ (Jules Kaouatchou)
 * 3:30 pm - Break
 * 3:40 pm - __Numpy and Matplotlib (basics)__ (Brad Cenko)
 * 4:50 pm - Closing Remarks
