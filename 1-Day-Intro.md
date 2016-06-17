@@ -3,7 +3,7 @@
     * Anaconda with Python 2.7
     * Jupyter notebook
     * Obtain Bootcamp repository using Git
-* 9:55 am - __Sample "Hello world"__ in 4 implementations:
+* 9:55 am - __Sample "Hello world"__ (Brent Smith) in 4 implementations:
     * from a script
     * through the interactive python shell (i.e., python),
     * through the IPython shell (i.e., ipython),
