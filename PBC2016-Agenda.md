@@ -38,7 +38,7 @@
 * 11:15: [GUI with Python](http://github.com/JulesKouatchou/PBC2016/blob/master/Lectures/Day_03/03_GUI/PBC2016_GUI_with_GTK.ipynb), Andrey Timokhin
 * 12:15: **Lunch**
 * 13:15: [Introduction to Basemap](https://github.com/JulesKouatchou/PBC2016/blob/master/Lectures/Day_03/04_Basemap/bcbm_instructions.txt), Peter Hall
-* 14:15: Engineering Application, Steve Waterbury
+* 14:15: [Engineering Application](https://github.com/JulesKouatchou/PBC2016/blob/master/Lectures/Day_03/05_Engineering_App/README), Steve Waterbury
 * 15:15: **Break**
 * 15:30: Earth Science Application, Ali L.Yagci
 * 16:30: Wrap-up/Feedback
